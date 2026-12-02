@@ -25,10 +25,6 @@ for user_names in dataset.keys():
 
 
 
-
-
-
-
 # MORE ABOUT PRACTISE ABOUT THE PASSWORD AUTHENTICATOR
 import getpass
 name_input= input("Enter  the username:")
