@@ -1,4 +1,5 @@
 # THE PASSWORD AUTHENTICATOR PROJECT
+#Getting the username and then askng for the password
 
 import getpass
 user_1 = input("Enter the username:")
