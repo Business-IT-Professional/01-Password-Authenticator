@@ -1,4 +1,4 @@
-# THE PASSWORD AUTHENTICATOR
+# THE PASSWORD AUTHENTICATOR PROJECT
 
 import getpass
 user_1 = input("Enter the username:")
