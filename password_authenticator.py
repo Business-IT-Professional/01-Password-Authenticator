@@ -41,3 +41,15 @@ for names in database.keys():
             password = getpass.getpass("Enter the user-password again:")
             print("Great! you entered")
 
+
+import getpass
+user =input("enter your name:")
+dic = {"ali":"234", "danish":"445"}
+for name in dic.keys():
+    if name == user:
+        print("Brilliant")
+        password = getpass.getpass("Enter the password:")
+        while password != dic.get(name):
+            password =getpass.getpass(f"Enter the password again :")
+        else:
+            print("Great! you entered in to account")
